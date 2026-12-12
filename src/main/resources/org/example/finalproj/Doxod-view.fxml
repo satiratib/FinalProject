@@ -10,7 +10,6 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.finalproj.DoxodScene">
    <children>
       <Label fx:id="lastOperations" layoutX="226.0" layoutY="145.0" prefHeight="17.0" prefWidth="149.0" text="Last Operations:">
@@ -19,7 +18,7 @@
          </font>
       </Label>
       <Button layoutY="2.0" mnemonicParsing="false" onAction="#MainMenu" prefHeight="25.0" prefWidth="53.0" text="Меню" />
-      <TableView fx:id="table" layoutX="166.0" layoutY="164.0" prefHeight="200.0" prefWidth="225.0">
+      <TableView fx:id="table" layoutX="166.0" layoutY="164.0" prefHeight="200.0" prefWidth="227.0">
         <columns>
           <TableColumn fx:id="dateCol" prefWidth="75.0" text="Дата" />
           <TableColumn fx:id="titleCol" prefWidth="75.0" text="Вид" />
@@ -35,6 +34,6 @@
          </children>
       </HBox>
       <Button fx:id="deleteBtn" layoutX="411.0" layoutY="252.0" mnemonicParsing="false" onAction="#deleteOP" text="Удалить" visible="false" />
-      <Label fx:id="balanceLbl" layoutX="68.0" layoutY="6.0" text="Баланс: 0.0 Р" />
+      <Label fx:id="balanceLbl" layoutX="68.0" layoutY="6.0" prefHeight="17.0" prefWidth="280.0" text="Баланс: 0.0 Р" />
    </children>
 </AnchorPane>
