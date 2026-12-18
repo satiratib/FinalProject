@@ -1,6 +1,8 @@
 package org.example.finalproj;
 
 import javafx.beans.Observable;
+import javafx.beans.property.DoubleProperty;
+import javafx.beans.property.SimpleDoubleProperty;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
@@ -19,6 +21,8 @@ import java.util.stream.Collectors;
 
 public class OperationStorage {
     public static final ObservableList<Operation> OPERATIONS = FXCollections.observableArrayList();
+
+
 
     private static final Path FILE_PATH = Paths.get("operations.txt");
 

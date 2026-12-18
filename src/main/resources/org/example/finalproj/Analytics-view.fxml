@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+
+<StackPane prefHeight="453.0" prefWidth="652.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.finalproj.AnalyticsScene">
+   <children>
+      <AnchorPane prefHeight="500.0" prefWidth="600.0" style="-fx-background-color: linear-gradient(to bottom right,  #f2f6f3, #e2efe6);">
+         <children>
+            <PieChart fx:id="expensePieChart" layoutX="56.0" layoutY="28.0" prefHeight="386.0" prefWidth="554.0" />
+            <Button fx:id="lyltbt" layoutX="-4.0" layoutY="-3.0" mnemonicParsing="false" onAction="#BackScene" prefHeight="31.0" prefWidth="59.0" style="-fx-background-color: #ffffff;" text="Back" textFill="#0c522a">
+               <font>
+                  <Font size="13.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

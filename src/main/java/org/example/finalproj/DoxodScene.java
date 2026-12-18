@@ -40,6 +40,8 @@ public class DoxodScene {
     private Label balanceLbl;
     @FXML
     private Button deleteBtn;
+    @FXML
+    Button LYTINP;
 
     @FXML
     public void initialize() {
@@ -100,8 +102,21 @@ public class DoxodScene {
         Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
         stage.setScene((new Scene(root)));
         stage.show();
+        stage.centerOnScreen();
     }
 
+    @FXML
+    public void LYTin(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("Analytics-viewINP.fxml"));
+        Parent root = loader.load();
+
+        Scene scene = new Scene(root);
+        scene.getStylesheets().add(HelloApplication.class.getResource("style.css").toExternalForm());
+        Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        stage.setScene(scene);
+        stage.show();
+        stage.centerOnScreen();
+    }
 
 
 

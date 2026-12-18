@@ -40,6 +40,8 @@ public class RasxodScene {
     private Label balanceLbl;
     @FXML
     private Button deleteBtn;
+    @FXML
+    Button LYTscene;
 
     @FXML
     public void initialize() {
@@ -101,8 +103,18 @@ public class RasxodScene {
         stage.setScene((new Scene(root)));
         stage.show();
     }
+    @FXML
+    public void AnalytScene(ActionEvent event) throws IOException {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("Analytics-view.fxml"));
+        Parent root = loader.load();
 
+        Scene scene = new Scene(root);
+        scene.getStylesheets().add(HelloApplication.class.getResource("style.css").toExternalForm());
+        Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        stage.setScene(scene);
+        stage.show();
+        stage.centerOnScreen();
 
-
+    }
 
 }
